@@ -1,0 +1,15 @@
+{
+  "current": {
+    "color_primary": "#1a1a1a",
+    "color_secondary": "#8B6914",
+    "color_accent": "#B87333",
+    "color_background": "#0d0d0d",
+    "color_surface": "#1a1a1a",
+    "color_text": "#e8e0d4",
+    "color_text_muted": "#9a8e7f",
+    "font_heading": "playfair_display_n7",
+    "font_body": "source_sans_pro_n4",
+    "font_body_size": 16,
+    "cart_type": "drawer"
+  }
+}
